@@ -3,3 +3,6 @@ dist/
 .npm-cache/
 .blind-*
 .DS_Store
+renders/*.mp4
+renders/*_first.png
+renders/*_last.png

@@ -111,7 +111,7 @@ async function initialize() {
     camera.updateMatrixWorld(true);
   }
 
-  function draw(travel: number, config: Flags & { fixedJitter?: boolean; unwrapped?: boolean } = {}, timed = false) {
+  function draw(travel: number, config: Flags & { fixedJitter?: boolean; unwrapped?: boolean; jitterStep?: number } = {}, timed = false) {
     if (!config.unwrapped) travel = mod(travel, LOOP);
     size(); aim(travel);
     const t = mod(travel, LOOP), enabled = { ...options, ...config };
@@ -125,7 +125,7 @@ async function initialize() {
     backend.trackTimestamp = timed && device.features.has('timestamp-query');
     renderer.render(scene, camera);
     const data = textureAllocation(renderer, depthTexture);
-    shafts.draw(nativeTexture(renderer, target.texture), data.msaaTexture ?? data.texture, air, camera, travel, enabled, winter, !!config.fixedJitter, backend.trackTimestamp);
+    shafts.draw(nativeTexture(renderer, target.texture), data.msaaTexture ?? data.texture, air, camera, travel, enabled, winter, !!config.fixedJitter, backend.trackTimestamp, config.jitterStep);
   }
 
   function select(id: Season) {
@@ -235,8 +235,29 @@ async function initialize() {
     get season() { return season; },
     get flight() { return { ...flight }; },
     get stats() { return { ...forest.stats }; },
+    canvasFormat: shafts.format,
+    async holdSeason(a: number, w: number) {
+      transition = undefined;
+      autumn = a;
+      winter = w;
+      const active: Season = w > 0.5 ? 'winter' : a > 0.5 ? 'autumn' : 'summer';
+      select(active);
+      if (queuedBake) {
+        air.finishSync();
+        mat.updateAir();
+        queuedBake = false;
+      }
+      if (Math.abs(bakedWinter - winter) > 1e-4) {
+        sun.bake(winter);
+        air.start();
+        air.finishSync();
+        await device.queue.onSubmittedWorkDone();
+        mat.updateAir();
+        bakedWinter = winter;
+      }
+    },
     lock, stop,
-    async render(t: number, config: Flags & { fixedJitter?: boolean; pixels?: boolean; timed?: boolean; unwrapped?: boolean } = {}) {
+    async render(t: number, config: Flags & { fixedJitter?: boolean; pixels?: boolean; timed?: boolean; unwrapped?: boolean; jitterStep?: number } = {}) {
       stop();
       const start = performance.now();
       draw(t, config, config.timed);

@@ -199,6 +199,8 @@ export class Shafts {
   private previous?: GPUTexture;
   private previousAir?: GPUTexture;
   private timestamps?: { querySet: GPUQuerySet; resolve: GPUBuffer; read: GPUBuffer };
+  private readBuffer?: GPUBuffer;
+  private readBufferSize = 0;
   private width = 0;
   private height = 0;
 
@@ -231,7 +233,7 @@ export class Shafts {
     this.width = width; this.height = height;
   }
 
-  draw(color: GPUTexture, depth: GPUTexture, air: Airlight, camera: PerspectiveCamera, time: number, flags: { fog: boolean; bloom: boolean; shadow: boolean }, winter: number, freezingJitter: boolean, timed: boolean) {
+  draw(color: GPUTexture, depth: GPUTexture, air: Airlight, camera: PerspectiveCamera, time: number, flags: { fog: boolean; bloom: boolean; shadow: boolean }, winter: number, freezingJitter: boolean, timed: boolean, jitterStep?: number) {
     if (color !== this.previous || this.previousAir !== air.native) {
       if (this.width !== color.width || this.height !== color.height || !this.outputs.length) this.resize(color.width, color.height);
       this.previous = color; this.previousAir = air.native;
@@ -249,7 +251,7 @@ export class Shafts {
     const t = mod(time, LOOP);
     this.device.queue.writeBuffer(this.uniform, 0, new Float32Array([
       camera.position.x, camera.position.y, camera.position.z, t,
-      forward.x, forward.y, forward.z, freezingJitter ? 0 : Math.floor(t * 30 + 0.000001),
+      forward.x, forward.y, forward.z, freezingJitter ? 0 : (jitterStep ?? Math.floor(t * 30 + 0.000001)),
       e[0]*f*camera.aspect, e[1]*f*camera.aspect, e[2]*f*camera.aspect, camera.near,
       e[4]*f, e[5]*f, e[6]*f, camera.far,
       +flags.fog, +flags.bloom, 0, winter,
@@ -287,7 +289,13 @@ export class Shafts {
 
   async read() {
     const stride = Math.ceil(this.width * 4 / 256) * 256;
-    const buffer = this.device.createBuffer({ size: stride*this.height, usage: GPUBufferUsage.COPY_DST | GPUBufferUsage.MAP_READ });
+    const needed = stride * this.height;
+    if (!this.readBuffer || this.readBufferSize !== needed) {
+      this.readBuffer?.destroy();
+      this.readBuffer = this.device.createBuffer({ size: needed, usage: GPUBufferUsage.COPY_DST | GPUBufferUsage.MAP_READ });
+      this.readBufferSize = needed;
+    }
+    const buffer = this.readBuffer;
     const cmd = this.device.createCommandEncoder();
     cmd.copyTextureToBuffer({ texture: this.outputs[4] }, { buffer, bytesPerRow: stride }, [this.width,this.height]);
     this.device.queue.submit([cmd.finish()]);
@@ -295,7 +303,7 @@ export class Shafts {
     const source = new Uint8Array(buffer.getMappedRange());
     const result = new Uint8Array(this.width*this.height*4);
     for (let y=0;y<this.height;y++) result.set(source.subarray(y*stride,y*stride+this.width*4),y*this.width*4);
-    buffer.unmap(); buffer.destroy();
+    buffer.unmap();
     return result;
   }
 }

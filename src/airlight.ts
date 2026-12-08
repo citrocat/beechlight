@@ -116,6 +116,10 @@ export class Airlight {
     return true;
   }
 
+  finishSync() {
+    while (this.busy) this.step();
+  }
+
   async finish() {
     while (this.busy) {
       this.step();
