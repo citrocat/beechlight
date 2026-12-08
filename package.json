@@ -1,0 +1,24 @@
+{
+  "dependencies": {
+    "@types/three": "^0.187.0",
+    "lil-gui": "^0.21.0",
+    "playwright-core": "^1.65.2",
+    "three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@webgpu/types": "^0.1.74"
+  },
+  "name": "under-the-beeches",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "shot": "node tools/shot.mjs",
+    "profile": "node tools/profile.mjs",
+    "check": "node tools/check.mjs"
+  }
+}

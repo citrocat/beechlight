@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10201b">
+  <link rel="icon" href="data:,">
+  <title>Raptor Outline · Under the Beeches</title>
+  <script type="module" src="/src/editor.ts"></script>
+</head>
+<body class="workbench">
+  <header class="site-header"><a href="/">← Under the Beeches</a><a href="/notes.html">Field notes ↗</a></header>
+  <main>
+    <div class="title-row"><div><h1>Raptor outline</h1><p>Trace a bird from below. Drag the points on one wing to shape both.</p></div><button id="save" class="primary">Save outline <span>↗</span></button></div>
+    <div class="editor-grid">
+      <section class="panel trace">
+        <div class="panel-bar"><h2>Underside tracing</h2><label class="file-button">Import reference<input id="reference" type="file" accept="image/*"></label></div>
+        <div class="trace-area"><canvas id="trace" aria-label="Editable mirrored wing, tail and body curves"></canvas><div class="no-image" id="image-hint">Drop an underside reference here</div></div>
+        <div class="panel-footer"><div class="segments" aria-label="Editable curve"><button data-curve="wing" aria-pressed="true">Wing</button><button data-curve="tail" aria-pressed="false">Tail</button><button data-curve="body" aria-pressed="false">Body</button></div><button id="reset">Reset points</button></div>
+      </section>
+      <section class="panel preview">
+        <div class="panel-bar"><h2>Feather fit</h2><span class="count" id="count"></span></div>
+        <canvas id="preview" aria-label="Animated preview of fitted feathers"></canvas>
+        <div class="panel-footer"><label for="flap">Wingbeat</label><input id="flap" type="range" step="0.001" min="0" max="18" value="3"><button id="play" aria-label="Pause wingbeat">Pause</button></div>
+        <div class="key"><span><i class="wing-key"></i> Wing</span><span><i class="tail-key"></i> Tail</span><span><i class="body-key"></i> Body</span><span><i class="joint-key"></i> Wrist and palm</span></div>
+        <p class="tip">Double-click the active curve to add a point. Select a point and press Delete to remove it.</p>
+      </section>
+    </div>
+    <output id="editor-status" role="status"></output>
+  </main>
+</body>
+</html>

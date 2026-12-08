@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10201b">
+  <link rel="icon" href="data:,">
+  <title>Field Notes · Under the Beeches</title>
+  <link rel="stylesheet" href="/src/pages.css">
+</head>
+<body class="notebook">
+  <header class="site-header"><a href="/">← Under the Beeches</a><a href="/outline.html">Raptor outline ↗</a></header>
+  <main>
+    <div class="notes-hero">
+      <div><h1>Field notes</h1><p>An eighteen-second walk through a procedural beech forest at dawn.</p><a class="primary" href="/">Enter the forest <span>↗</span></a></div>
+      <svg viewBox="0 0 560 280" role="img" aria-label="Plan of the repeating forest strip with three gaps and the bird's flight path">
+        <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#b9c7a0" stroke-opacity=".16"/></pattern><g id="tree"><circle r="12" fill="#99a779" fill-opacity=".19"/><circle r="3" fill="#a7b388"/></g><g id="gap"><circle r="19" fill="#edc98d" fill-opacity=".13" stroke="#edc98d" stroke-dasharray="3 4"/><circle r="4" fill="#edc98d"/></g></defs>
+        <rect x="37" y="37" width="480" height="193" fill="url(#grid)" stroke="#8eac92" stroke-opacity=".5"/>
+        <path d="M37 118h480m-480 43h480" stroke="#83b7a6" stroke-opacity=".65" stroke-dasharray="4 6"/>
+        <path d="M37 139H501l-8-6m8 6-8 6" fill="none" stroke="#a6c9b9"/>
+        <path d="M37 140c70-34 125-35 184-5s119 34 181-2 95-9 115 7" fill="none" stroke="#efc990" stroke-width="2"/>
+        <g><use href="#tree" x="61" y="90"/><use href="#tree" x="99" y="72"/><use href="#tree" x="143" y="101"/><use href="#tree" x="202" y="77"/><use href="#tree" x="240" y="103"/><use href="#tree" x="283" y="65"/><use href="#tree" x="324" y="100"/><use href="#tree" x="376" y="77"/><use href="#tree" x="425" y="99"/><use href="#tree" x="465" y="70"/><use href="#tree" x="501" y="94"/><use href="#tree" x="62" y="184"/><use href="#tree" x="114" y="199"/><use href="#tree" x="172" y="173"/><use href="#tree" x="211" y="206"/><use href="#tree" x="265" y="187"/><use href="#tree" x="317" y="203"/><use href="#tree" x="366" y="171"/><use href="#tree" x="405" y="203"/><use href="#tree" x="461" y="181"/><use href="#tree" x="498" y="198"/></g>
+        <use href="#gap" x="116" y="94"/><use href="#gap" x="254" y="170"/><use href="#gap" x="442" y="108"/>
+        <path d="M37 244v9m0-5h480m0-4v9" stroke="#8eac92"/>
+        <text x="277" y="269" text-anchor="middle" fill="#c3ccb5">18 m repeating strip</text>
+      </svg>
+    </div>
+    <section class="notes-section"><div class="note-mark">01</div><div><h2>A forest on a ring</h2><p>At one metre per second, the camera travels eighteen metres in eighteen seconds. The next strip has the same trees, saplings and openings. Tree spacing uses the shorter distance around the strip, so the join follows the same planting rules as its interior.</p><div class="equation">d<sub>y</sub> = min(|Δy| mod 18, 18 − |Δy| mod 18)</div></div></section>
+    <section class="notes-section"><div class="note-mark">02</div><div><h2>Branches support the crown</h2><p>Trunk forks follow the golden angle. Alternating smaller shoots flatten toward the tips to make beech leaf plates. Branch radii propagate inward from the tips with exponent 2.4. Four neighboring trees shape the slivers of sky between mature crowns.</p><div class="equation">r<sub>parent</sub><sup>2.4</sup> = Σ r<sub>child</sub><sup>2.4</sup></div></div></section>
+    <section class="notes-section"><div class="note-mark">03</div><div><h2>Sunlight through layers</h2><p>A first-depth map finds the front of the canopy. Two additive passes count leaves across eight depth bands. A separate depth map records wood. Six compute dispatches write the airlight volume, whose color is sampled along the view rays and upsampled using five depth-weighted taps.</p><div class="process" aria-label="Canopy and trunk depth, then airlight volume, then fog compositing"><span>Solar maps</span><b>→</b><span>Airlight volume</span><b>→</b><span>Fog + color</span></div></div></section>
+    <section class="notes-section"><div class="note-mark">04</div><div><h2>Feathers in the flight corridor</h2><p>Curved shafts follow the traced outline until they hit its edge. Four knots carry the stroke from shoulder to palm. The bird flaps fourteen times in two bursts, then glides. Branches in the swept envelope bend downward from a safe joint.</p><a href="/outline.html">Open the outline editor ↗</a></div></section>
+    <section class="notes-section"><div class="note-mark">05</div><div><h2>Leaves that stay through winter</h2><p>Autumn colour moves through the canopy by tree. Mature branches lose their leaves card by card in winter, exposing fine buds and twigs. Saplings retain dried copper leaves lower down, a habit called marcescence. Snow falls fifteen metres per cycle.</p></div></section>
+  </main>
+</body>
+</html>
