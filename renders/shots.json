@@ -1,0 +1,53 @@
+{
+  "summer": {
+    "time": 6.75,
+    "width": 1440,
+    "height": 900,
+    "mean": 126.95,
+    "low": 48,
+    "high": 206,
+    "colors": 1146,
+    "gpuErrors": [],
+    "stats": {
+      "visible": 168,
+      "parts": 985,
+      "culled": 359,
+      "cards": 1072065.4000000027,
+      "draws": 1970
+    }
+  },
+  "autumn": {
+    "time": 9.5,
+    "width": 1440,
+    "height": 900,
+    "mean": 139.55,
+    "low": 51,
+    "high": 217,
+    "colors": 1864,
+    "gpuErrors": [],
+    "stats": {
+      "visible": 173,
+      "parts": 955,
+      "culled": 429,
+      "cards": 1045418.400000003,
+      "draws": 1910
+    }
+  },
+  "winter": {
+    "time": 15.3,
+    "width": 1440,
+    "height": 900,
+    "mean": 157.22,
+    "low": 56,
+    "high": 231,
+    "colors": 927,
+    "gpuErrors": [],
+    "stats": {
+      "visible": 172,
+      "parts": 958,
+      "culled": 418,
+      "cards": 1031359.8000000032,
+      "draws": 1916
+    }
+  }
+}

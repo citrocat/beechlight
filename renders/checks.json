@@ -1,0 +1,66 @@
+{
+  "seam": {
+    "exact": 0,
+    "translated": 0.00792,
+    "seamStep": 17.5562065,
+    "firstStep": 17.592456833333333,
+    "lastStep": 17.5562065
+  },
+  "equivalence": [
+    {
+      "t": 0.23,
+      "pixels": 2000000,
+      "changed": 0,
+      "excludedParts": 351
+    },
+    {
+      "t": 6.75,
+      "pixels": 2000000,
+      "changed": 0,
+      "excludedParts": 413
+    },
+    {
+      "t": 12.41,
+      "pixels": 2000000,
+      "changed": 0,
+      "excludedParts": 339
+    },
+    {
+      "t": 17.94,
+      "pixels": 2000000,
+      "changed": 0,
+      "excludedParts": 372
+    }
+  ],
+  "visibility": {
+    "frames": 541,
+    "fps": 30,
+    "transitions": 170,
+    "violations": 0,
+    "edgeFrames": 148,
+    "edgePixels": 0,
+    "visibleRange": [
+      153,
+      169
+    ],
+    "gpuErrors": []
+  },
+  "clearance": {
+    "adjusted": 26,
+    "clearance": 0.611005034129761,
+    "samples": 1621,
+    "hingeMax": 1.0531707479367138,
+    "tested": 93165,
+    "blocked": 0,
+    "nearest": {
+      "tree": 4,
+      "branch": 100,
+      "leaf": true,
+      "x": -3.8791638723813735,
+      "height": 4.777645464658198,
+      "z": 15.683358981656518,
+      "radius": 0.699611596546444
+    },
+    "feathers": 190
+  }
+}
