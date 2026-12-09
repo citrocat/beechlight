@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="231" height="28" role="img" aria-label="Live Demo: Open in Browser">
+  <g shape-rendering="crispEdges">
+    <rect width="90" height="28" fill="#182220"/>
+    <rect x="90" width="141" height="28" fill="#099268"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" letter-spacing="0.8">
+    <text x="45.0" y="17.5" fill="#d9e5df">LIVE DEMO</text>
+    <text x="160.5" y="17.5" font-weight="bold">OPEN IN BROWSER</text>
+  </g>
+</svg>

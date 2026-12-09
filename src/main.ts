@@ -285,7 +285,7 @@ initialize().then(({ api, play }) => {
   const message = document.createElement('div');
   message.className = 'error';
   message.append('The forest could not start in this browser. ');
-  const link = document.createElement('a'); link.href = '/notes.html'; link.textContent = 'Open field notes';
+  const link = document.createElement('a'); link.href = './notes.html'; link.textContent = 'Open field notes';
   message.append(link);
   loader.replaceChildren(message);
 });

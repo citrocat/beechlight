@@ -7,6 +7,7 @@
 **A zero-asset procedural WebGPU beech forest at dawn — 1.4M leaf cards, volumetric sunshafts, and a 190-feather soaring raptor in an exact 18-second loop**
 
 <p>
+  <a href="https://citrocat.github.io/beechlight/"><img src="docs/assets/badge-demo.svg" alt="Live Demo: Open in Browser" /></a>
   <img src="docs/assets/badge-webgpu.svg" alt="API: WebGPU + WGSL" />
   <img src="docs/assets/badge-engine.svg" alt="Engine: Three.js TSL" />
   <a href="docs/benchmarks/checks.json"><img src="docs/assets/badge-assets.svg" alt="Assets: 100% Procedural" /></a>
@@ -31,7 +32,7 @@ Zero `.glb` models, zero `.bin` geometry files, and zero `.png` / `.webp` textur
 
 ## Quick Start
 
-Beechlight runs in any WebGPU-enabled desktop browser (Chrome 113+, Edge 113+, Safari 18+, or [ego lite](https://github.com/citrolabs/ego-lite)) with Node.js 22+ for local development and headless verification.
+Try the hosted build right away at **[https://citrocat.github.io/beechlight/](https://citrocat.github.io/beechlight/)** (plus the live **[Raptor Outline Workbench](https://citrocat.github.io/beechlight/outline.html)** and **[Field Notes](https://citrocat.github.io/beechlight/notes.html)**), or run it locally in any WebGPU-enabled desktop browser (Chrome 113+, Edge 113+, Safari 18+, or [ego lite](https://github.com/citrolabs/ego-lite)) with Node.js 22+.
 
 ### 1. Install & Run
 

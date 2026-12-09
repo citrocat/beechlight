@@ -40,7 +40,7 @@ export function spline(points: Point[], closed: boolean, steps = 12): Point[] {
 
 export async function loadOutline(): Promise<Outline> {
   try {
-    const data: unknown = await fetch('/bird-outline.json', { cache: 'no-store' }).then(r => r.json());
+    const data: unknown = await fetch('./bird-outline.json', { cache: 'no-store' }).then(r => r.json());
     if (validOutline(data)) return data;
   } catch { /* The analytic outline also works offline. */ }
   return structuredClone(defaultOutline);
