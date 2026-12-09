@@ -46,6 +46,7 @@ function outlineWriter(): Plugin {
 }
 
 export default defineConfig({
+  base: './',
   plugins: [outlineWriter()],
   build: {
     chunkSizeWarningLimit: 900,
