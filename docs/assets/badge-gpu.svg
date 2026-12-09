@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="28" role="img" aria-label="Metal 3: 2.56ms 720p · 5.58ms 4.2Mpx">
+  <g shape-rendering="crispEdges">
+    <rect width="75" height="28" fill="#182220"/>
+    <rect x="75" width="235" height="28" fill="#5f3dc4"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" letter-spacing="0.8">
+    <text x="37.5" y="17.5" fill="#d9e5df">METAL 3</text>
+    <text x="192.5" y="17.5" font-weight="bold">2.56MS 720P · 5.58MS 4.2MPX</text>
+  </g>
+</svg>

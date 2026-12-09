@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="209" height="28" role="img" aria-label="Assets: 100% Procedural">
+  <g shape-rendering="crispEdges">
+    <rect width="68" height="28" fill="#182220"/>
+    <rect x="68" width="141" height="28" fill="#2b8a3e"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" letter-spacing="0.8">
+    <text x="34.0" y="17.5" fill="#d9e5df">ASSETS</text>
+    <text x="138.5" y="17.5" font-weight="bold">100% PROCEDURAL</text>
+  </g>
+</svg>

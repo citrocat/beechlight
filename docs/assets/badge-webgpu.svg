@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="28" role="img" aria-label="API: WebGPU + WGSL">
+  <g shape-rendering="crispEdges">
+    <rect width="45" height="28" fill="#182220"/>
+    <rect x="45" width="125" height="28" fill="#0b7285"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" letter-spacing="0.8">
+    <text x="22.5" y="17.5" fill="#d9e5df">API</text>
+    <text x="107.5" y="17.5" font-weight="bold">WEBGPU + WGSL</text>
+  </g>
+</svg>

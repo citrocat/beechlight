@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="28" role="img" aria-label="Engine: Three.js TSL">
+  <g shape-rendering="crispEdges">
+    <rect width="68" height="28" fill="#182220"/>
+    <rect x="68" width="118" height="28" fill="#1f2937"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" letter-spacing="0.8">
+    <text x="34.0" y="17.5" fill="#d9e5df">ENGINE</text>
+    <text x="127.0" y="17.5" font-weight="bold">THREE.JS TSL</text>
+  </g>
+</svg>

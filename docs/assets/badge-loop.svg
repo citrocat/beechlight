@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="28" role="img" aria-label="Loop: 18s @ 60fps Seamless">
+  <g shape-rendering="crispEdges">
+    <rect width="52" height="28" fill="#182220"/>
+    <rect x="52" width="180" height="28" fill="#b45309"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" letter-spacing="0.8">
+    <text x="26.0" y="17.5" fill="#d9e5df">LOOP</text>
+    <text x="142.0" y="17.5" font-weight="bold">18S @ 60FPS SEAMLESS</text>
+  </g>
+</svg>

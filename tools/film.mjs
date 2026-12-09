@@ -10,8 +10,8 @@ import { chrome } from './browser.mjs';
 
 const seasonsMode = process.env.SEASONS === '1' || process.env.SEASONS === 'true';
 const defaultOut = seasonsMode
-  ? 'renders/under-the-beeches-seasons-18s-60fps.mp4'
-  : 'renders/under-the-beeches-summer-18s-60fps.mp4';
+  ? 'renders/beechlight-seasons-18s-60fps.mp4'
+  : 'renders/beechlight-summer-18s-60fps.mp4';
 
 const [outFile = defaultOut, sizeArg = '1920x1080', fpsArg = '60', secArg = '18'] = process.argv.slice(2);
 const [outW, outH] = sizeArg.split('x').map(Number);

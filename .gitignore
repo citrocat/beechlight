@@ -1,8 +1,29 @@
+# Dependencies & build output
 node_modules/
 dist/
 .npm-cache/
+*.tsbuildinfo
+
+# Local renders, recordings & transient captures
+renders/
+output/
+*.mp4
+*.webm
+*.mov
+
+# Agent sandboxes, worktrees & logs
+.worktree/
+.reference/
 .blind-*
+.film-*
+*.log
+
+# OS & editor metadata
 .DS_Store
-renders/*.mp4
-renders/*_first.png
-renders/*_last.png
+.AppleDouble
+.LSOverride
+._*
+.vscode/
+.idea/
+.env
+.env.*

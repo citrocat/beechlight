@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="28" role="img" aria-label="License: MIT">
+  <g shape-rendering="crispEdges">
+    <rect width="75" height="28" fill="#182220"/>
+    <rect x="75" width="47" height="28" fill="#3da639"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" letter-spacing="0.8">
+    <text x="37.5" y="17.5" fill="#d9e5df">LICENSE</text>
+    <text x="98.5" y="17.5" font-weight="bold">MIT</text>
+  </g>
+</svg>

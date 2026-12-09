@@ -16,7 +16,7 @@ type Marker = { key: keyof Outline; index: number };
 let outline = await loadOutline();
 let rig = fitRaptor(outline), active: Curve = 'wing', selected: Marker | undefined, dragging = false;
 let running = !new URLSearchParams(location.search).has('test'), time = 3.0, previous = 0, reference: HTMLImageElement | undefined;
-const channel = new BroadcastChannel('under-the-beeches:outline');
+const channel = new BroadcastChannel('beechlight:outline');
 const point = new Vector3();
 const history: Outline[] = [];
 let dirty = true;
@@ -182,7 +182,7 @@ play.addEventListener('click',()=>{running=!running;play.textContent=running?'Pa
 flap.addEventListener('input',()=>{time=Number(flap.value);drawPreview();});
 
 const db = new Promise<IDBDatabase>((resolve,reject)=>{
-  const r=indexedDB.open('under-the-beeches',1);
+  const r=indexedDB.open('beechlight',1);
   r.onupgradeneeded=()=>r.result.createObjectStore('reference');
   r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);
 });

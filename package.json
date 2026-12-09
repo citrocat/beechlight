@@ -1,18 +1,20 @@
 {
-  "dependencies": {
-    "@types/three": "^0.187.0",
-    "lil-gui": "^0.21.0",
-    "playwright-core": "^1.65.2",
-    "three": "^0.187.0",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.2"
-  },
-  "devDependencies": {
-    "@types/node": "^26.6.11",
-    "@webgpu/types": "^0.1.74"
-  },
-  "name": "under-the-beeches",
+  "name": "beechlight",
+  "version": "0.1.0",
+  "description": "Zero-asset procedural WebGPU beech forest at dawn — botanical pipe-model trees, crown shyness, volumetric sunshafts, 190-feather soaring raptor, live photo-tracing workbench, and seamless 18s seasonal loops.",
+  "license": "MIT",
   "type": "module",
+  "keywords": [
+    "webgpu",
+    "threejs",
+    "wgsl",
+    "tsl",
+    "procedural-generation",
+    "volumetric-lighting",
+    "creative-coding",
+    "crown-shyness",
+    "seamless-loop"
+  ],
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "tsc --noEmit && vite build",
@@ -22,5 +24,22 @@
     "check": "node tools/check.mjs",
     "film": "node tools/film.mjs",
     "film:seasons": "SEASONS=1 node tools/film.mjs"
-  }
+  },
+  "dependencies": {
+    "lil-gui": "^0.21.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/three": "^0.187.0",
+    "@webgpu/types": "^0.1.74",
+    "playwright-core": "^1.65.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/citrocat/beechlight"
+  },
+  "homepage": "https://github.com/citrocat/beechlight"
 }

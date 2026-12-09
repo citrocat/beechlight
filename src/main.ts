@@ -203,7 +203,7 @@ async function initialize() {
     if (e.key.toLowerCase() === 'f') void fullscreen();
     if (e.key.toLowerCase() === 'g') { meter.hidden = !meter.hidden; gui?.show(!meter.hidden); }
   });
-  const channel = new BroadcastChannel('under-the-beeches:outline');
+  const channel = new BroadcastChannel('beechlight:outline');
   let pending = false;
   let rebuild = 0;
   async function rebuildFlight() {
