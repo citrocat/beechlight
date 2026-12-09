@@ -11,7 +11,7 @@
   <img src="docs/assets/badge-webgpu.svg" alt="API: WebGPU + WGSL" />
   <img src="docs/assets/badge-engine.svg" alt="Engine: Three.js TSL" />
   <a href="docs/benchmarks/checks.json"><img src="docs/assets/badge-assets.svg" alt="Assets: 100% Procedural" /></a>
-  <a href="docs/benchmarks/film-seasons-18s-60fps.json"><img src="docs/assets/badge-loop.svg" alt="Loop: 18s @ 60fps Seamless" /></a>
+  <a href="https://github.com/citrocat/beechlight/releases/tag/v0.1.0"><img src="docs/assets/badge-loop.svg" alt="Loop: 18s @ 60fps Seamless" /></a>
   <a href="docs/benchmarks/profile-4mp.json"><img src="docs/assets/badge-gpu.svg" alt="Metal 3: 2.56ms 720p · 5.58ms 4.2Mpx" /></a>
   <a href="LICENSE"><img src="docs/assets/badge-license.svg" alt="License: MIT" /></a>
 </p>
@@ -26,7 +26,7 @@ Zero `.glb` models, zero `.bin` geometry files, and zero `.png` / `.webp` textur
 
 <img src="docs/assets/seasons.jpg" alt="Summer, Autumn, and Winter in Beechlight" width="100%" />
 
-<sub>Live botanical transitions across <b>Summer</b> (emerald canopy &amp; teal sunshafts), <b>Autumn</b> (staggered golden-copper crowns), and <b>Winter</b> (bare twig buds, sapling marcescence, and falling snow).</sub>
+<sub>Live botanical transitions across <b>Summer</b> (emerald canopy &amp; teal sunshafts), <b>Autumn</b> (staggered golden-copper crowns), and <b>Winter</b> (bare twig buds, sapling marcescence, and falling snow) — <a href="https://github.com/citrocat/beechlight/releases/tag/v0.1.0">watch or download the 18s 1080p60 3-season seamless film (v0.1.0)</a>.</sub>
 
 </div>
 
