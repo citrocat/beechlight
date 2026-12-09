@@ -23,7 +23,8 @@
     "profile": "node tools/profile.mjs",
     "check": "node tools/check.mjs",
     "film": "node tools/film.mjs",
-    "film:seasons": "SEASONS=1 node tools/film.mjs"
+    "film:seasons": "SEASONS=1 node tools/film.mjs",
+    "og": "node tools/og.mjs"
   },
   "dependencies": {
     "lil-gui": "^0.21.0",
